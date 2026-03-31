@@ -1,0 +1,127 @@
+html{
+    background-image: url(https://media.rainpos.com/EE_Schenck/MAS8243-OO.jpg);
+}
+
+header img{
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.728);
+}
+
+.parent{
+    position: relative;
+    width: 100%;
+}
+
+.parent img{
+ width: 50%;
+ display: block;
+margin-left: 350px;
+}
+
+.text_div{
+    position: absolute;
+    top: 8%;
+    left: 33%;
+    transform: translate(-50%, - 50%);
+    color: rgba(255, 255, 255, 0.745);
+    font-size: 60px;
+    font-weight: bold;
+    text-shadow: 5px 5px 5px rgb(0, 0, 0) ;
+
+}
+
+.navi{
+    background-color: rgba(255, 255, 255, 0.543);
+    gap: 20px;
+    display: flex;
+    padding: 10px 155px;
+    width: 140px;
+    border: 10px;
+    border-radius: 10px ;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.716);
+    margin: 10px 500px;
+    text-align: center;
+
+ }
+
+ nav a{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-family: 'Times New Roman', Times, serif;
+
+ }
+ .sec1{
+    background-color: rgba(243, 243, 203, 0.649);
+    padding: 10px;
+    width: 49%;
+    display: block;
+    border-radius: 10px;
+    margin: 10px 80px;
+    text-align: justify;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.776);
+    font-family: serif;
+    font-weight: 10px;
+    line-height: 25px;
+      font-family: 'Times New Roman', Times, serif;
+ }
+
+ aside p{
+    margin-top: 20%;
+    margin-right: 1%;
+    margin-left: 57%;
+    text-align: justify;
+    position: absolute;
+       background-color: rgba(243, 243, 203, 0.948);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.783);
+      font-family: 'Times New Roman', Times, serif;
+ }
+
+ aside img{
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.718);
+    border-radius: 10px;
+    margin-top: 1%;
+    margin-left: 70%;
+    position: absolute;
+    transition-duration: 1s;
+    width: 300px;
+    height: 280px;
+ }
+
+ aside img:hover{
+    width: 252px;
+    height: 420px;
+    transition-duration: 1s;
+ }
+
+ footer img{
+   border-radius: 50%;
+   margin-left: 44%;
+   margin-right: 50%;
+   width: 150px;
+   height: 150px;
+   position: absolute;
+   transition-duration: 1s;
+ }
+
+ footer p{
+   font-size: 20px;
+   font-weight: bold;
+   margin-top: 10%;
+   margin-left: 34%;
+   padding: 1px;
+   display: flex;
+   position: absolute;
+   text-align: justify;
+   font-family: 'Times New Roman', Times, serif;
+ }
+
+
+ footer img:hover{
+   width: 170px;
+   height: 170px;
+   transition-duration: 1s;
+ }
+
+ 
